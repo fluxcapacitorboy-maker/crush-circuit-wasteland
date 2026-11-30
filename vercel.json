@@ -1,6 +1,6 @@
 {
   "framework": null,
   "installCommand": "echo Ready",
-  "buildCommand": "unzip -q Crush-Circuit-Wasteland-Living-Desert.zip -d extracted && mkdir -p public && D=$(find extracted -type d -name dist | head -n 1) && test -n \"$D\" && cp -R \"$D\"/. public/",
+  "buildCommand": "unzip -q Crush-Circuit-Wasteland-Diorama.zip -d extracted && mkdir -p public && D=$(find extracted -type d -name dist | head -n 1) && test -n \"$D\" && cp -R \"$D\"/. public/",
   "outputDirectory": "public"
 }
